@@ -19,6 +19,14 @@ A Java program that generates a hybrid creature from two user-provided creatures
 - Eclipse
 - JUnit
 
+## Dependencies
+
+This project was developed using:
+
+- Java
+- Eclipse
+- JUnit 5
+
 ## Author
 
 Dalton Halilovic
